@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Class 12 Study Hub - CBSE study notes, important questions, sample papers and previous year papers.">
+  <meta name="theme-color" content="#102a43">
+  <title>Class 12 Study Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#102a43;--blue:#2563eb;--sky:#eaf2ff;--ink:#172b4d;--muted:#64748b;--line:#e5eaf1;--paper:#f7f9fc;--white:#fff;--green:#0f9f6e}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif}
+    a{color:inherit;text-decoration:none} button,input,select{font:inherit}
+    .topbar{background:var(--navy);color:#fff}.nav{max-width:1160px;margin:auto;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:11px;font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-.4px}.brand-mark{width:39px;height:39px;border-radius:12px;background:#dbeafe;color:#12335a;display:grid;place-items:center;font-size:21px}
+    .navlinks{display:flex;gap:22px;color:#d9e6f5;font-size:14px}.navlinks a:hover{color:#fff}
+    .hero{background:linear-gradient(120deg,#102a43,#174a75);color:#fff;padding:68px 22px 72px}
+    .hero-inner{max-width:1160px;margin:auto;display:grid;grid-template-columns:1.4fr .8fr;align-items:center;gap:34px}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 11px;border:1px solid #ffffff38;border-radius:99px;color:#dbeafe;font-size:12px;font-weight:700;letter-spacing:.5px;text-transform:uppercase}
+    h1{font-family:Manrope,sans-serif;font-size:clamp(36px,5vw,58px);line-height:1.08;letter-spacing:-2px;margin:19px 0 15px;max-width:690px}
+    .hero p{color:#d7e5f5;line-height:1.7;max-width:610px;margin:0 0 25px;font-size:16px}
+    .primary{display:inline-flex;align-items:center;justify-content:center;background:#fff;color:#153653;padding:12px 18px;border-radius:10px;font-weight:800;font-size:14px}
+    .hero-card{background:#ffffff12;border:1px solid #ffffff25;border-radius:20px;padding:22px;backdrop-filter:blur(6px)}
+    .hero-card h3{margin:0 0 15px;font-family:Manrope,sans-serif}.stat{display:flex;justify-content:space-between;padding:12px 0;border-top:1px solid #ffffff25;color:#dbeafe;font-size:14px}.stat strong{color:#fff}
+    main{max-width:1160px;margin:auto;padding:42px 22px 70px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:20px}
+    .section-head h2{font-family:Manrope,sans-serif;font-size:27px;letter-spacing:-.8px;margin:0 0 6px}.section-head p{color:var(--muted);margin:0;font-size:14px}
+    .tools{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 24px}.search{flex:1;min-width:210px;position:relative}
+    .search input,.filter{width:100%;height:45px;border:1px solid var(--line);border-radius:10px;background:#fff;padding:0 14px;color:var(--ink);outline:none}
+    .search input:focus,.filter:focus{border-color:#8bb5ff;box-shadow:0 0 0 3px #dbeafe}
+    .filter{width:auto;min-width:165px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .subject{background:#fff;border:1px solid var(--line);border-radius:15px;padding:19px;transition:.18s;min-height:174px;display:flex;flex-direction:column}
+    .subject:hover{transform:translateY(-3px);box-shadow:0 12px 28px #17365b12;border-color:#cbdaf0}
+    .subject-top{display:flex;justify-content:space-between;align-items:center}.subject-icon{width:43px;height:43px;border-radius:12px;background:var(--sky);display:grid;place-items:center;font-size:21px}
+    .tag{font-size:11px;color:#1d5db5;background:#eff6ff;border-radius:99px;padding:5px 8px;font-weight:700}
+    .subject h3{font-family:Manrope,sans-serif;margin:15px 0 5px;font-size:17px}.subject p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
+    .subject button{margin-top:auto;align-self:flex-start;border:0;background:none;color:var(--blue);font-weight:800;padding:13px 0 0;cursor:pointer}
+    .resources{margin-top:52px}.resource-list{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .resource{background:#fff;border:1px solid var(--line);border-radius:13px;padding:17px;display:flex;gap:13px;align-items:flex-start}
+    .resource-icon{width:39px;height:39px;border-radius:11px;background:#f1f5f9;display:grid;place-items:center;font-size:18px;flex:none}
+    .resource h3{font-size:14px;margin:1px 0 5px}.resource p{font-size:12px;color:var(--muted);margin:0;line-height:1.5}
+    .notice{margin-top:32px;background:#eff6ff;border:1px solid #dbeafe;border-radius:14px;padding:17px 19px;color:#24476b;font-size:13px;line-height:1.6}
+    footer{background:#0b2034;color:#d5e2ef;padding:27px 22px;text-align:center;font-size:12px}footer strong{color:#fff}
+    .modal-backdrop{position:fixed;inset:0;background:#0b1729a8;display:none;align-items:center;justify-content:center;padding:18px;z-index:10}
+    .modal-backdrop.open{display:flex}.modal{background:#fff;border-radius:17px;max-width:620px;width:100%;max-height:82vh;overflow:auto;padding:22px}
+    .modal-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.modal-head h2{font:800 22px Manrope;margin:0}.close{border:0;background:#f1f5f9;border-radius:9px;width:36px;height:36px;font-size:20px;cursor:pointer}
+    .material{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid var(--line);border-radius:11px;padding:13px;margin-top:11px}
+    .material small{display:block;color:var(--muted);margin-top:4px}.material a{background:#eaf2ff;color:#1d4ed8;border-radius:8px;padding:8px 11px;font-weight:800;font-size:12px;white-space:nowrap}
+    .empty{color:var(--muted);padding:22px;text-align:center;grid-column:1/-1;background:#fff;border:1px dashed #cbd5e1;border-radius:12px}
+    @media(max-width:760px){.hero-inner{grid-template-columns:1fr}.hero{padding:48px 20px}.hero-card{max-width:440px}.grid,.resource-list{grid-template-columns:repeat(2,1fr)}.navlinks{gap:12px;font-size:12px}}
+    @media(max-width:520px){.nav{padding:14px 16px}.navlinks{display:none}.hero{padding:42px 18px}.hero p{font-size:14px}main{padding:34px 16px 55px}.grid,.resource-list{grid-template-columns:1fr}.section-head h2{font-size:23px}.subject{min-height:155px}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav">
+      <a class="brand" href="#"><span class="brand-mark">12</span><span>Class 12 Study Hub</span></a>
+      <div class="navlinks"><a href="#subjects">Subjects</a><a href="#resources">Study Resources</a><a href="#about">About</a></div>
+    </nav>
+  </header>
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">✦ CBSE CLASS 12 LEARNING PORTAL</span>
+        <h1>Your learning.<br>One place.</h1>
+        <p>Find subject-wise notes, important questions, sample papers and previous year papers — organised to make your Class 12 preparation easier.</p>
+        <a class="primary" href="#subjects">Explore study materials&nbsp; →</a>
+      </div>
+      <aside class="hero-card">
+        <h3>Study smarter, stay organised.</h3>
+        <div class="stat"><span>Study level</span><strong>Class 12</strong></div>
+        <div class="stat"><span>Board</span><strong>CBSE</strong></div>
+        <div class="stat"><span>Access</span><strong>Open to students</strong></div>
+      </aside>
+    </div>
+  </section>
+  <main>
+    <section id="subjects">
+      <div class="section-head">
+        <div><h2>Explore your subjects</h2><p>Choose a subject to find its available material.</p></div>
+      </div>
+      <div class="tools">
+        <div class="search"><input id="searchInput" type="search" placeholder="Search subjects or materials..." aria-label="Search subjects or materials"></div>
+        <select id="typeFilter" class="filter" aria-label="Filter material type">
+          <option value="all">All material types</option><option value="Notes">Notes</option><option value="Important Questions">Important Questions</option><option value="Sample Papers">Sample Papers</option><option value="Previous Year Papers">Previous Year Papers</option>
+        </select>
+      </div>
+      <div class="grid" id="subjectGrid"></div>
+    </section>
+    <section class="resources" id="resources">
+      <div class="section-head"><div><h2>Study resources</h2><p>Quick access to useful preparation sections.</p></div></div>
+      <div class="resource-list">
+        <article class="resource"><span class="resource-icon">⭐</span><div><h3>Important Questions</h3><p>Selected questions for revision and practice.</p></div></article>
+        <article class="resource"><span class="resource-icon">📝</span><div><h3>Sample Papers</h3><p>Practice papers to understand exam patterns.</p></div></article>
+        <article class="resource"><span class="resource-icon">📚</span><div><h3>Previous Year Papers</h3><p>Past papers for exam preparation.</p></div></article>
+      </div>
+    </section>
+    <div class="notice" id="about"><strong>About this portal:</strong> Class 12 Study Hub is a student-friendly collection of learning resources. Always check the latest CBSE syllabus and your school’s instructions before relying on any study material.</div>
+  </main>
+  <footer>© <span id="year"></span> <strong>Class 12 Study Hub</strong> · Learn with confidence.</footer>
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-head"><h2 id="modalTitle">Subject materials</h2><button class="close" id="closeModal" aria-label="Close">×</button></div>
+      <div id="materialList"></div>
+    </div>
+  </div>
+  <script>
+    /*
+      ADMIN EDITING:
+      Add or update your PDF links in the MATERIALS list below.
+      Upload PDFs to Google Drive, set General access to "Anyone with the link"
+      and role to "Viewer", then paste the share link as `url`.
+      Never put passwords or secret keys in this public file.
+    */
+    const SUBJECTS = [
+      {id:"accountancy",name:"Accountancy",icon:"🧮",description:"Partnership firms and company accounts."},
+      {id:"economics",name:"Economics",icon:"📈",description:"Macroeconomics and Indian Economic Development."},
+      {id:"business",name:"Business Studies",icon:"💼",description:"Principles, functions and business finance."},
+      {id:"english",name:"English",icon:"📖",description:"Literature, reading and writing skills."},
+      {id:"hindi",name:"Hindi",icon:"अ",description:" पाठ्यपुस्तक, लेखन और अभ्यास सामग्री."},
+      {id:"fine-arts",name:"Fine Arts",icon:"🎨",description:"Theory notes and visual arts preparation."}
+    ];
+
+    // EXAMPLE entries are placeholders. Replace them with your own real PDF links.
+    const MATERIALS = [
+      {subject:"accountancy",title:"Add your Accountancy notes here",type:"Notes",chapter:"Chapter-wise notes",url:""},
+      {subject:"economics",title:"Add your Economics notes here",type:"Notes",chapter:"Chapter-wise notes",url:""},
+      {subject:"business",title:"Add your Business Studies notes here",type:"Important Questions",chapter:"Important questions",url:""},
+      {subject:"english",title:"Add your English sample paper here",type:"Sample Papers",chapter:"Practice paper",url:""},
+      {subject:"hindi",title:"Add your Hindi study material here",type:"Notes",chapter:"Study notes",url:""},
+      {subject:"fine-arts",title:"Add your Fine Arts notes here",type:"Notes",chapter:"Theory notes",url:""}
+    ];
+
+    const grid = document.getElementById("subjectGrid");
+    const search = document.getElementById("searchInput");
+    const filter = document.getElementById("typeFilter");
+    const backdrop = document.getElementById("modalBackdrop");
+    const materialList = document.getElementById("materialList");
+    let activeSubject = null;
+
+    function getSubject(id){ return SUBJECTS.find(s=>s.id===id); }
+    function visibleMaterials(subjectId){
+      const q = search.value.trim().toLowerCase();
+      const type = filter.value;
+      return MATERIALS.filter(m=>{
+        const subject = getSubject(m.subject);
+        const matchesSubject = !subjectId || m.subject===subjectId;
+        const matchesType = type==="all" || m.type===type;
+        const matchesQuery = !q || [m.title,m.chapter,m.type,subject?.name].join(" ").toLowerCase().includes(q);
+        return matchesSubject && matchesType && matchesQuery;
+      });
+    }
+    function renderSubjects(){
+      const q = search.value.trim().toLowerCase();
+      const cards = SUBJECTS.filter(s=>{
+        const matchesName = s.name.toLowerCase().includes(q);
+        const matchesMaterial = MATERIALS.some(m=>m.subject===s.id && [m.title,m.chapter,m.type].join(" ").toLowerCase().includes(q));
+        return !q || matchesName || matchesMaterial;
+      });
+      grid.innerHTML = cards.length ? cards.map(s=>`
+        <article class="subject">
+          <div class="subject-top"><span class="subject-icon">${s.icon}</span><span class="tag">CLASS 12</span></div>
+          <h3>${s.name}</h3><p>${s.description}</p>
+          <button type="button" data-subject="${s.id}">View materials →</button>
+        </article>`).join("") : `<div class="empty">No matching subject found. Try another search.</div>`;
+      grid.querySelectorAll("button[data-subject]").forEach(b=>b.addEventListener("click",()=>openSubject(b.dataset.subject)));
+    }
+    function openSubject(id){
+      activeSubject=id;
+      const subject=getSubject(id);
+      document.getElementById("modalTitle").textContent=subject.name+" · Study Material";
+      renderModal();
+      backdrop.classList.add("open");
+    }
+    function renderModal(){
+      const items=visibleMaterials(activeSubject);
+      materialList.innerHTML=items.length ? items.map(m=>{
+        const link = m.url && m.url.trim();
+        return `<div class="material"><div><strong>${m.title}</strong><small>${m.chapter} · ${m.type}</small></div>${link?`<a href="${link}" target="_blank" rel="noopener">Open PDF ↗</a>`:`<span class="tag">Coming soon</span>`}</div>`;
+      }).join("") : `<div class="empty">No materials match this filter yet.</div>`;
+    }
+    search.addEventListener("input",()=>{renderSubjects();if(activeSubject)renderModal();});
+    filter.addEventListener("change",()=>{renderSubjects();if(activeSubject)renderModal();});
+    document.getElementById("closeModal").addEventListener("click",()=>backdrop.classList.remove("open"));
+    backdrop.addEventListener("click",e=>{if(e.target===backdrop)backdrop.classList.remove("open");});
+    document.addEventListener("keydown",e=>{if(e.key==="Escape")backdrop.classList.remove("open");});
+    document.getElementById("year").textContent=new Date().getFullYear();
+    renderSubjects();
+  </script>
+</body>
+</html>
