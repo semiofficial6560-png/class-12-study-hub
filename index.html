@@ -113,26 +113,31 @@
       and role to "Viewer", then paste the share link as `url`.
       Never put passwords or secret keys in this public file.
     */
-    const SUBJECTS = [
-      {id:"accountancy",name:"Accountancy",icon:"🧮",description:"Partnership firms and company accounts."},
-      
-{subject:"economics",title:"Micro Economics – Complete Notes",type:"Notes",chapter:"All Chapters",url:"https://drive.google.com/file/d/1-nsc3_EyMDvTZ4aUDW3cUFr8FmttcxfN/view?usp=drivesdk"},
-      
-      {id:"business",name:"Business Studies",icon:"💼",description:"Principles, functions and business finance."},
-      {id:"english",name:"English",icon:"📖",description:"Literature, reading and writing skills."},
-      {id:"hindi",name:"Hindi",icon:"अ",description:" पाठ्यपुस्तक, लेखन और अभ्यास सामग्री."},
-      {id:"fine-arts",name:"Fine Arts",icon:"🎨",description:"Theory notes and visual arts preparation."}
-    ];
+    
 
     // EXAMPLE entries are placeholders. Replace them with your own real PDF links.
-    const MATERIALS = [
-      {subject:"accountancy",title:"Add your Accountancy notes here",type:"Notes",chapter:"Chapter-wise notes",url:""},
-      {subject:"economics",title:"Add your Economics notes here",type:"Notes",chapter:"Chapter-wise notes",url:""},
-      {subject:"business",title:"Add your Business Studies notes here",type:"Important Questions",chapter:"Important questions",url:""},
-      {subject:"english",title:"Add your English sample paper here",type:"Sample Papers",chapter:"Practice paper",url:""},
-      {subject:"hindi",title:"Add your Hindi study material here",type:"Notes",chapter:"Study notes",url:""},
-      {subject:"fine-arts",title:"Add your Fine Arts notes here",type:"Notes",chapter:"Theory notes",url:""}
-    ];
+    
+const MATERIALS = [
+  {subject:"accountancy",title:"Add your Accountancy notes here",type:"Notes",chapter:"Chapter-wise notes",url:""},
+
+  {subject:"economics",title:"Micro Economics – Complete Notes",type:"Notes",chapter:"All Chapters",url:"https://drive.google.com/file/d/1-nsc3_EyMDvTZ4aUDW3cUFr8FmttcxfN/view?usp=drivesdk"},
+
+  {subject:"business",title:"Add your Business Studies notes here",type:"Important Questions",chapter:"Important questions",url:""},
+  {subject:"english",title:"Add your English sample paper here",type:"Sample Papers",chapter:"Practice paper",url:""},
+  {subject:"hindi",title:"Add your Hindi study material here",type:"Notes",chapter:"Study notes",url:""},
+  {subject:"fine-arts",title:"Add your Fine Arts notes here",type:"Notes",chapter:"Theory notes",url:""}
+];
+
+    
+const SUBJECTS = [
+  {id:"accountancy",name:"Accountancy",icon:"🧮",description:"Partnership firms and company accounts."},
+  {id:"economics",name:"Economics",icon:"📈",description:"Macroeconomics and Indian Economic Development."},
+  {id:"business",name:"Business Studies",icon:"💼",description:"Principles, functions and business finance."},
+  {id:"english",name:"English",icon:"📖",description:"Literature, reading and writing skills."},
+  {id:"hindi",name:"Hindi",icon:"अ",description:"पाठ्यपुस्तक, लेखन और अभ्यास सामग्री."},
+  {id:"fine-arts",name:"Fine Arts",icon:"🎨",description:"Theory notes and visual arts preparation."}
+];
+
 
     const grid = document.getElementById("subjectGrid");
     const search = document.getElementById("searchInput");
